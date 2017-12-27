@@ -12,10 +12,10 @@ API for embedded device Raw H264 stream input.
 Chrome & safari Hardware decoding support.
 
 ### Browser support ###
-`Firefox 49+
-Chrome 49+
-OSX Safari 9.1+
-MS Edge 14+
-Opera 41+
-Android 4.4.4+`
-IE 11 /Win8/Win10
+* Firefox 49+
+* Chrome 49+
+* OSX Safari 9.1+
+* MS Edge 14+
+* Opera 41+
+* Android 4.4.4+`
+* IE 11 /Win8/Win10
